@@ -1,0 +1,1 @@
+[ PyQt4 学习笔记](http://blog.csdn.net/Kai_gai/article/details/49472295)
