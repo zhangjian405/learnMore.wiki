@@ -11,3 +11,6 @@ Algorithm for detecting “clusters” of dots[Algorithm for detecting “cluste
 [OpenCV-Laser-Tracker/TrackLaser/track_laser.py](https://github.com/Ankur/OpenCV-Laser-Tracker/blob/master/TrackLaser/track_laser.py)
 
 [Measuring distance using a webcam and a laser](https://shaneormonde.wordpress.com/2014/01/25/webcam-laser-rangefinder/)
+
+搜索关键字：
+opencv clustering dots
