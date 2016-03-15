@@ -12,5 +12,6 @@ Algorithm for detecting “clusters” of dots[Algorithm for detecting “cluste
 
 [Measuring distance using a webcam and a laser](https://shaneormonde.wordpress.com/2014/01/25/webcam-laser-rangefinder/)
 
+[OpenCV shape detection](http://www.pyimagesearch.com/2016/02/08/opencv-shape-detection/)
 搜索关键字：
 opencv clustering dots
